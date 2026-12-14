@@ -17,7 +17,7 @@ jobs:
       - name: prepare-page
         run: |
           FEEDS="$(cat feeds.txt)"
-          wget -q -O tinyfeed https://github.com/TheBigRoomXXL/tinyfeed/releases/latest/download/tinyfeed_linux_arm64
+          wget -q -O tinyfeed https://github.com/TheBigRoomXXL/tinyfeed/releases/latest/download/tinyfeed_linux_amd64
           chmod +x tinyfeed
           mkdir www
           echo $FEEDS | ./tinyfeed > ./www/index.html
